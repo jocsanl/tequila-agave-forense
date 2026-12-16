@@ -10,3 +10,4 @@ Para comenzar a trabajar en análisis forense en sistemas Windows, se deben llev
 4. Felices análisis forenses.
 
 Manual completo y foro de la comunidad en http://tequila-so.org
+baffba5c3615fab5ad085254fdbd4714c0dddd10
